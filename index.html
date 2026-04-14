@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – MyBookClub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink:        #1a1612;
+      --ink-mid:    #4a3f35;
+      --ink-light:  #8a7a6e;
+      --accent:     #6b4f8c;
+      --accent-sub: #f0eaf7;
+      --cream:      #faf8f4;
+      --border:     #e8e0d6;
+      --card:       #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 300;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--ink);
+      color: var(--cream);
+      padding: 56px 24px 48px;
+      text-align: center;
+    }
+
+    .logo-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 32px;
+      opacity: 0.85;
+    }
+
+    .logo-mark svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .logo-mark span {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 18px;
+      letter-spacing: 0.02em;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    header .meta {
+      font-size: 14px;
+      color: rgba(250,248,244,0.5);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* ── Nav tabs ── */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      padding: 16px 32px;
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink-light);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* ── Layout ── */
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+
+    section {
+      display: none;
+    }
+    section.active {
+      display: block;
+    }
+
+    /* ── Intro box ── */
+    .intro-box {
+      background: var(--accent-sub);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin-bottom: 48px;
+      font-size: 15px;
+      color: var(--ink-mid);
+    }
+
+    /* ── Section headings ── */
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.45rem;
+      color: var(--ink);
+      margin-top: 48px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2:first-of-type { margin-top: 0; }
+
+    p { margin-bottom: 14px; color: var(--ink-mid); }
+
+    ul, ol {
+      margin: 0 0 14px 22px;
+      color: var(--ink-mid);
+    }
+
+    li { margin-bottom: 6px; }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Data table ── */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 28px;
+      font-size: 15px;
+    }
+
+    .data-table th {
+      text-align: left;
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-light);
+      padding: 10px 14px;
+      background: var(--cream);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .data-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      color: var(--ink-mid);
+      vertical-align: top;
+    }
+
+    .data-table tr:last-child td { border-bottom: none; }
+    .data-table tr:hover td { background: var(--accent-sub); }
+
+    /* ── Contact card ── */
+    .contact-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-top: 48px;
+      text-align: center;
+    }
+
+    .contact-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .contact-card a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 24px;
+      background: var(--accent);
+      color: white;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+    }
+
+    .contact-card a:hover {
+      background: #5a3f7a;
+      text-decoration: none;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--ink-light);
+    }
+
+    @media (max-width: 540px) {
+      nav a { padding: 14px 18px; font-size: 14px; }
+      .data-table { font-size: 13px; }
+      .data-table th, .data-table td { padding: 10px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-mark">
+    <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="4" y="4" width="8" height="20" rx="1.5" fill="rgba(250,248,244,0.9)"/>
+      <rect x="14" y="6" width="8" height="18" rx="1.5" fill="rgba(250,248,244,0.55)"/>
+      <rect x="2" y="22" width="22" height="2" rx="1" fill="rgba(250,248,244,0.4)"/>
+    </svg>
+    <span>MyBookClub</span>
+  </div>
+  <h1>Legal</h1>
+  <p class="meta">Privacy Policy &amp; Terms of Use</p>
+</header>
+
+<nav>
+  <a href="#" class="active" data-tab="privacy" onclick="switchTab(event,'privacy')">Privacy Policy</a>
+  <a href="#" data-tab="terms" onclick="switchTab(event,'terms')">Terms of Use</a>
+</nav>
+
+<main>
+
+  <!-- ══════════════════════════════════ PRIVACY ══════════════════════════════════ -->
+  <section id="privacy" class="active">
+
+    <div class="intro-box">
+      Your privacy matters to us. This policy explains exactly what data MyBookClub collects, why we collect it, and how you can control it. We don't sell your data — ever.
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>MyBookClub ("we", "us", "our") is an iOS app that helps readers discover and join local book clubs. If you have questions about this policy, contact us at <a href="mailto:app.mybookclub@gmail.com">app.mybookclub@gmail.com</a>.</p>
+
+    <h2>2. What Data We Collect</h2>
+    <p>We collect only what is necessary to provide the service:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Why we collect it</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Email address</strong></td>
+          <td>Account creation and authentication</td>
+        </tr>
+        <tr>
+          <td><strong>Display name</strong></td>
+          <td>Shown to other club members</td>
+        </tr>
+        <tr>
+          <td><strong>Profile photo</strong> (optional)</td>
+          <td>Displayed on your profile and in clubs</td>
+        </tr>
+        <tr>
+          <td><strong>Bio</strong> (optional)</td>
+          <td>Displayed on your public profile</td>
+        </tr>
+        <tr>
+          <td><strong>Genre preferences</strong></td>
+          <td>Personalise club recommendations</td>
+        </tr>
+        <tr>
+          <td><strong>Reading frequency</strong></td>
+          <td>Set during onboarding to match you with suitable clubs</td>
+        </tr>
+        <tr>
+          <td><strong>Approximate location</strong></td>
+          <td>Discover nearby book clubs. Stored as a city label and rounded coordinates only. Never tracked continuously.</td>
+        </tr>
+        <tr>
+          <td><strong>Club activity</strong></td>
+          <td>Posts, RSVPs, votes, reading progress — to power the app's core features</td>
+        </tr>
+        <tr>
+          <td><strong>Device push token</strong></td>
+          <td>Send meeting reminders and join-request notifications</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>We do <strong>not</strong> collect precise real-time GPS tracking, advertising identifiers, browsing history, contacts, or any health data.</p>
+
+    <h2>3. How We Use Your Data</h2>
+    <ul>
+      <li>To create and maintain your account</li>
+      <li>To show you nearby book clubs</li>
+      <li>To enable club features: voting, reading progress, board posts, meeting RSVPs</li>
+      <li>To send push notifications you've opted into (meeting reminders, join requests)</li>
+      <li>To improve the app (aggregate, anonymised analytics only via TelemetryDeck — no personal data is shared)</li>
+    </ul>
+
+    <h2>4. Data Storage &amp; Security</h2>
+    <p>All data is stored securely on <strong>Supabase</strong> (supabase.com), a trusted backend platform with SOC 2 compliance, encryption at rest, and encryption in transit (TLS). We apply Row-Level Security policies so users can only access data they are permitted to see.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <table class="data-table">
+      <thead>
+        <tr><th>Service</th><th>Purpose</th><th>Privacy Policy</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Supabase</td>
+          <td>Database, authentication, file storage</td>
+          <td><a href="https://supabase.com/privacy" target="_blank">supabase.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Google Sign-In</td>
+          <td>Optional third-party authentication</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Apple Sign-In</td>
+          <td>Optional third-party authentication</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Google Books API</td>
+          <td>Book search and metadata</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>TelemetryDeck</td>
+          <td>Anonymous, privacy-first analytics</td>
+          <td><a href="https://telemetrydeck.com/privacy/" target="_blank">telemetrydeck.com/privacy</a></td>
+        </tr>
+        <tr>
+          <td>Apple Push Notification Service (APNs)</td>
+          <td>Delivering push notifications</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>We do not share your personal data with any other third parties for advertising or commercial purposes.</p>
+
+    <h2>6. Your Rights (GDPR &amp; Beyond)</h2>
+    <p>Depending on your location, you have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> — export all your data via Settings → Export My Data</li>
+      <li><strong>Deletion</strong> — permanently delete your account and all associated data via Settings → Delete Account</li>
+      <li><strong>Correction</strong> — update your profile at any time in the app</li>
+      <li><strong>Portability</strong> — your data export is provided in JSON format</li>
+      <li><strong>Withdraw consent</strong> — disable push notifications at any time in Settings → Notifications</li>
+    </ul>
+    <p>These features are built into the app. For other requests, email <a href="mailto:app.mybookclub@gmail.com">app.mybookclub@gmail.com</a>.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>MyBookClub is not directed at children under 13. We do not knowingly collect data from anyone under 13. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.</p>
+
+    <h2>8. Data Retention</h2>
+    <p>We retain your data for as long as your account is active. When you delete your account, your personal data (profile, posts, RSVPs, reading progress) is permanently removed from our systems within 30 days. Aggregate anonymised data may be retained longer for service improvement.</p>
+
+    <h2>9. Push Notifications</h2>
+    <p>We send push notifications for: meeting reminders (24 hours and 1 hour before), and join-request updates for club organisers. You can disable these at any time in the app (Settings → Notifications) or via your iPhone's notification settings.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this policy from time to time. We'll note the updated date at the top of this page. Continued use of the app after changes constitutes acceptance of the revised policy. For material changes, we will notify you via the app.</p>
+
+    <p><em>Last updated: April 2026</em></p>
+
+    <div class="contact-card">
+      <h3>Questions about your privacy?</h3>
+      <p style="font-size:15px; color: var(--ink-light); margin-top:6px;">We're happy to help with any data-related requests.</p>
+      <a href="mailto:app.mybookclub@gmail.com">app.mybookclub@gmail.com</a>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════ TERMS ══════════════════════════════════ -->
+  <section id="terms">
+
+    <div class="intro-box">
+      By using MyBookClub, you agree to these terms. They're written to be clear and fair — please read them.
+    </div>
+
+    <h2>1. Acceptance of Terms</h2>
+    <p>By downloading or using MyBookClub ("the App"), you agree to be bound by these Terms of Use. If you do not agree, please do not use the App.</p>
+
+    <h2>2. Who Can Use the App</h2>
+    <p>You must be at least 13 years old to use MyBookClub. By using the App, you confirm that you meet this requirement.</p>
+
+    <h2>3. Your Account</h2>
+    <ul>
+      <li>You are responsible for keeping your account credentials secure</li>
+      <li>You must provide accurate information when creating your account</li>
+      <li>You may not create accounts for others or impersonate another person</li>
+      <li>You are responsible for all activity that occurs under your account</li>
+    </ul>
+
+    <h2>4. Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Post content that is hateful, harassing, defamatory, or illegal</li>
+      <li>Share spoilers without marking them appropriately (use the spoiler toggle)</li>
+      <li>Spam club boards or vote sessions with irrelevant content</li>
+      <li>Attempt to gain unauthorised access to other users' accounts or our systems</li>
+      <li>Use the App for any commercial solicitation without our permission</li>
+      <li>Scrape, reverse-engineer, or otherwise extract data from the App</li>
+    </ul>
+
+    <h2>5. Club Organisers</h2>
+    <p>If you create a club, you are responsible for moderating its content and membership. MyBookClub reserves the right to remove clubs or content that violates these Terms.</p>
+
+    <h2>6. Content You Post</h2>
+    <p>You retain ownership of content you post (posts, comments, etc.). By posting, you grant MyBookClub a limited, non-exclusive licence to display that content within the App to other members of your club. We will never sell your content or use it for advertising.</p>
+
+    <h2>7. Intellectual Property</h2>
+    <p>The MyBookClub name, logo, and app design are our intellectual property. Book covers and metadata are sourced from the Google Books API and remain the property of their respective rights holders.</p>
+
+    <h2>8. Disclaimers</h2>
+    <p>MyBookClub is provided "as is" without warranties of any kind. We do not guarantee uninterrupted service. We are not responsible for the conduct of other users or the content of external websites linked from the App.</p>
+
+    <h2>9. Limitation of Liability</h2>
+    <p>To the fullest extent permitted by law, MyBookClub shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App.</p>
+
+    <h2>10. Termination</h2>
+    <p>We may suspend or terminate your account if you violate these Terms. You may delete your account at any time via Settings → Delete Account.</p>
+
+    <h2>11. Changes to These Terms</h2>
+    <p>We may update these Terms from time to time. Continued use of the App after changes constitutes acceptance. For material changes, we will notify you via the App.</p>
+
+    <h2>12. Governing Law</h2>
+    <p>These Terms are governed by the laws of France. Any disputes shall be subject to the exclusive jurisdiction of the courts of Paris, France.</p>
+
+    <p><em>Last updated: April 2026</em></p>
+
+    <div class="contact-card">
+      <h3>Questions about these Terms?</h3>
+      <p style="font-size:15px; color: var(--ink-light); margin-top:6px;">Get in touch and we'll clarify anything.</p>
+      <a href="mailto:app.mybookclub@gmail.com">app.mybookclub@gmail.com</a>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 MyBookClub &nbsp;·&nbsp;
+  <a href="#" onclick="switchTab(event,'privacy')">Privacy Policy</a
